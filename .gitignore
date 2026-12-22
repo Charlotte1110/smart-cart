@@ -1,0 +1,15 @@
+# Secrets
+.env
+
+# Generated at runtime
+runs/
+audio.wav
+fruit_counts.md
+
+# Model weights (downloaded automatically by ultralytics)
+*.pt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
